@@ -38,6 +38,20 @@
   font-style: italic;
 }
 
+.bio a {
+  	color: var(--ink);
+	text-decoration: underline;
+	font-style: italic;
+	text-underline-offset: 3px;
+	text-decoration-thickness: 1px;
+	transition: color 0.2s;
+	
+}
+
+.bio a:hover {
+  color: var(--muted);
+}
+
 .contact {
   margin-top: 48px;
   display: flex;

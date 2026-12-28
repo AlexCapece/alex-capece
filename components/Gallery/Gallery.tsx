@@ -31,9 +31,9 @@ export default function Gallery() {
       ))}
       <p className={styles.footer}>
         For assignments and inquiries:{" "}
-        <a href="mailto:alex.capece@gmail.com" className={styles.underline}>alex.capece@gmail.com</a>
+        <a href="mailto:alex.capece@gmail.com" className={styles.contact} rel="noopener noreferrer">alex.capece@gmail.com</a>
         {" "}
-        (<a href="tel:+12025060264" className={styles.underline}>+1 202-506-0264</a>)
+        (<a href="tel:+12025060264" className={styles.contact} rel="noopener noreferrer">+1 202-506-0264</a>)
       </p>
     </div>
   );

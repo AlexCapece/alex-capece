@@ -43,12 +43,24 @@
 
 .footer {
   margin-top: 24px;
-  /* padding: 24px; */
+  padding: 0 12px;
   font-family: var(--font-jost);
-  font-size: 1.3rem;
+  font-size: 1.1669rem;
   line-height: 1.7;
 }
 
 .underline {
   text-decoration: underline;
+}
+
+.contact {
+	color: var(--ink);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+	text-decoration-thickness: 1px;
+	transition: color 0.2s;
+}
+
+.contact:hover {
+	color: var(--muted);
 }
